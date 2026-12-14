@@ -1,7 +1,24 @@
+import { useState, useEffect } from "react";
+
 import Banner from "./banner";
 
-
 export default function Main() {
+    const [products, setProducts] = useState([]);
+    const [filteredProducts, setFilteredProducts] = useState([]);
+
+    useEffect(() => {
+        fetch("data/products.json")
+            .then(res => res.json())
+            .then(data => {
+                if (data.length == 0) console.log("unable to load any product");
+                else {
+                    setProducts(data);
+                    setFilteredProducts(data)
+                }
+            })
+            .catch(error => console.error(error))
+    }, [])
+
     return (
         <main>
             <Banner />
@@ -27,32 +44,21 @@ export default function Main() {
                     </nav>
 
                     <div className="products-grid">
-                        <article className="product-card">
-                            <div>
-                                <span className="discount-badge">57%</span>
-                                <img src="./images/products/23.webp" alt="Procesador AMD Ryzen 5 5500" className="product-image" />
-                            </div>
-                            <div>
-                                <p className="product-title">Procesador AMD Ryzen 5 5500 3.6GHz Box</p>
-                                <div className="product-price">
-                                    <span className="current-price">81.27€</span>
-                                    <span className="old-price">189€</span>
+                        {filteredProducts.map(product =>
+                            <article key={product.id} className="product-card">
+                                <div>
+                                    {product.discount > 0 && <span className="discount-badge">{Math.round(product.discount * 100)}%</span>}
+                                    <img src={"./images/products/"+product.image} alt={product.name} className="product-image" />
                                 </div>
-                            </div>
-                        </article>
-
-                        <article className="product-card">
-                            <div>
-                                <img src="./images/products/1.webp" alt="Sony PlayStation 5 Slim" className="product-image" />
-                            </div>
-                            <div>
-                                <p className="product-title">Sony PlayStation 5 Slim Chasis E</p>
-                                <div className="product-price">
-                                    <span className="current-price">649.99€</span>
+                                <div>
+                                    <p className="product-title">{product.name}</p>
+                                    <div className="product-price">
+                                        <span className="current-price">{(product.price * (1 - product.discount)).toFixed(2)}€</span>
+                                        {product.discount > 0 && <span className="old-price">{product.price}€</span>}
+                                    </div>
                                 </div>
-                            </div>
-                        </article>
-
+                            </article>
+                        )}
                     </div>
                 </div>
             </section>
