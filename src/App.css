@@ -134,13 +134,11 @@ header {
             align-items: center;
         }
 
-        .cart-header .btn-cerrar button {
+        .cart-header .btn-cerrar {
             background: transparent;
             border: none;
             font-size: 20px;
             cursor: pointer;
-            pointer-events: none;
-            /* Para que el click lo reciba el label */
         }
 
         .cart-title {

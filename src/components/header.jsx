@@ -1,7 +1,9 @@
 import { useState } from "react";
+import Cart from "./cart.jsx";
 
-export default function Header({ category, onCategory, onSearch }) {
+export default function Header({ category, onCategory, onSearch, cart, cartOpen, onToggleCart, onChangeQty, onRemove }) {
     const [text, setText] = useState("");
+    const cartCount = cart.reduce((sum, item) => sum + item.qty, 0);
 
     function handleSubmit(e) {
         e.preventDefault();
@@ -28,7 +30,8 @@ export default function Header({ category, onCategory, onSearch }) {
 
                 <section className="top-bar-right">
                     <div className="cart-wrapper">
-                        <button className="oc-cart"><i className="fa-solid fa-cart-shopping"></i> Mi cesta <span className="cart-count">0</span></button>
+                        <button className="oc-cart" onClick={() => onToggleCart(true)}><i className="fa-solid fa-cart-shopping"></i> Mi cesta <span className="cart-count">{cartCount}</span></button>
+                        <Cart cart={cart} cartOpen={cartOpen} onClose={() => onToggleCart(false)} onChangeQty={onChangeQty} onRemove={onRemove} />
                     </div>
                 </section>
             </nav>

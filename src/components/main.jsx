@@ -7,7 +7,7 @@ import { sortProducts } from "../functions/sort.jsx";
 
 const categories = ["Componentes", "Ordenadores", "Periféricos", "Consolas y videojuegos", "Móviles y tablets"];
 
-export default function Main({ search, category, onCategory }) {
+export default function Main({ search, category, onCategory, onAddToCart }) {
     const [products, setProducts] = useState([]);
     const [filteredProducts, setFilteredProducts] = useState([]);
     const [selectedProduct, setSelectedProduct] = useState(null);
@@ -40,6 +40,11 @@ export default function Main({ search, category, onCategory }) {
     function handleDialogClose() {
         setDialog(false);
         setSelectedProduct(null);
+    }
+
+    function handleAddToCart(product) {
+        onAddToCart(product);
+        handleDialogClose();
     }
 
     return (
@@ -86,7 +91,7 @@ export default function Main({ search, category, onCategory }) {
             </section>
 
             <div className="modal" style={{ display: (dialog ? "block" : "") }} onClick={handleDialogClose}></div>
-            {dialog && <Dialog product={selectedProduct} onClose={handleDialogClose} />}
+            {dialog && <Dialog product={selectedProduct} onClose={handleDialogClose} onAdd={handleAddToCart} />}
         </main>
     );
 }

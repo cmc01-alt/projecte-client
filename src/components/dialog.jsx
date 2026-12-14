@@ -1,4 +1,4 @@
-export default function Dialog({ product, onClose }) {
+export default function Dialog({ product, onClose, onAdd }) {
     return (
         <dialog className="modal-detail" open>
             <section className="product-detail">
@@ -18,7 +18,7 @@ export default function Dialog({ product, onClose }) {
             </section>
             <div className="modal-buttons">
                 <button id="btn-close-modal" onClick={onClose}>Cerrar</button>
-                <button id="add-to-cart">Añadir al carrito</button>
+                <button id="add-to-cart" onClick={() => onAdd(product)}>Añadir al carrito</button>
             </div>
         </dialog>
     );
