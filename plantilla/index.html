@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<!--
+  PLANTILLA ESTÁTICA (versión simplificada del proyecto PcComponentes de 1º)
+  Es la referencia de cómo tiene que quedar el HTML que genera React.
+  Ábrela en el navegador para verla. Aquí las rutas van con ../ porque está fuera de public/:
+  en React las imágenes son "./images/..." y el CSS ya está en src/App.css.
+-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PcComponentes - LLM</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="../src/App.css">
+</head>
+<body>
+    <!-- ========== HEADER ========== -->
+    <header>
+        <nav>
+            <a href="#"><img src="../public/images/logo-llm.png" alt="PcComponentes" class="logo"></a>
+
+            <section class="barra-busqueda">
+                <select class="catalogo">
+                    <option value="-1">Todo el catálogo</option>
+                    <option value="Componentes">Componentes</option>
+                    <option value="Ordenadores">Ordenadores</option>
+                    <option value="Periféricos">Periféricos</option>
+                    <option value="Consolas y videojuegos">Consolas y videojuegos</option>
+                    <option value="Móviles y tablets">Móviles y tablets</option>
+                </select>
+                <input type="text" class="buscar" placeholder="   Buscar">
+                <button class="btn-buscar"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </section>
+
+            <section class="top-bar-right">
+                <div class="cart-wrapper">
+                    <button class="oc-cart"><i class="fa-solid fa-cart-shopping"></i> Mi cesta <span class="cart-count">3</span></button>
+
+                    <!-- CESTA: en React se abre/cierra añadiendo la clase "open" -->
+                    <div class="cart-sidebar open">
+                        <div class="cart-header">
+                            <h2 class="cart-title">Mi Cesta</h2>
+                            <button class="btn-cerrar">✕</button>
+                        </div>
+                        <hr>
+                        <div class="cart-content">
+                            <div class="cart-item">
+                                <img src="../public/images/products/23.webp" alt="">
+                                <div>
+                                    <p>Procesador AMD Ryzen 5 5500 3.6GHz Box</p>
+                                    <div class="cart-qty">
+                                        <button>-</button><span>2</span><button>+</button>
+                                    </div>
+                                </div>
+                                <button class="btn-remove"><i class="fa-solid fa-trash"></i></button>
+                            </div>
+                            <div class="cart-item">
+                                <img src="../public/images/products/22.webp" alt="">
+                                <div>
+                                    <p>Ratón Logitech MX Master 4 Inalámbrico RF + Bluetooth 8000 DPI Grafito</p>
+                                    <div class="cart-qty">
+                                        <button>-</button><span>1</span><button>+</button>
+                                    </div>
+                                </div>
+                                <button class="btn-remove"><i class="fa-solid fa-trash"></i></button>
+                            </div>
+                            <!-- Si la cesta está vacía: <p class="cart-empty">Tu cesta está vacía</p> -->
+                        </div>
+                        <div class="cart-total">
+                            <span>Total</span>
+                            <span>291.54€</span>
+                        </div>
+                    </div>
+                    <div class="cart-overlay open"></div>
+                </div>
+            </section>
+        </nav>
+        <hr>
+    </header>
+
+    <!-- ========== MAIN ========== -->
+    <main>
+        <div class="top-banner">
+            Expertos en tecnología con un servicio 5 estrellas
+        </div>
+
+        <section class="banner-section">
+            <div class="banner-card apple">
+                <div>
+                    <h2>Regala Apple</h2>
+                    <p>Enamórate del MacBook Air M4 con hasta un</p>
+                    <div class="badge">-30%</div>
+                    <p class="small-text">de descuento ahora</p>
+                </div>
+                <button class="add-button">+</button>
+            </div>
+            <div class="banner-card ofertas">
+                <div>
+                    <span class="badge-purple">Hasta un</span>
+                    <h2>Ofertas TOP de la semana</h2>
+                    <p>Grandes descuentos en tecnología. ¡Aprovecha ahora!</p>
+                    <div class="badge badge-dark">-40%</div>
+                </div>
+                <button class="add-button">+</button>
+            </div>
+            <div class="banner-card reacondicionados">
+                <div>
+                    <h2>Reacondicionados al mejor precio</h2>
+                    <p>Ahorra hasta un 20% respecto al mismo producto nuevo.</p>
+                </div>
+                <button class="add-button add-button-blue">+</button>
+            </div>
+        </section>
+
+        <section class="seleccion-top">
+            <div class="cabecera-seccion">
+                <h2>Selección TOP</h2>
+                <h3>Tus productos favoritos de tecnología con ofertas y descuentos exclusivos.</h3>
+                <select>
+                    <option value="-1">Ordenar por...</option>
+                    <option value="P">Precio: de menor a mayor</option>
+                    <option value="D">Mayor descuento</option>
+                </select>
+            </div>
+            <div class="contenedor-carrusel">
+                <nav>
+                    <button class="filter-btn active">Todos</button>
+                    <button class="filter-btn">Componentes</button>
+                    <button class="filter-btn">Ordenadores</button>
+                    <button class="filter-btn">Periféricos</button>
+                    <button class="filter-btn">Consolas y videojuegos</button>
+                    <button class="filter-btn">Móviles y tablets</button>
+                </nav>
+
+                <div class="products-grid">
+                    <!-- Tarjeta CON descuento -->
+                    <article class="product-card">
+                        <div>
+                            <span class="discount-badge">57%</span>
+                            <img src="../public/images/products/23.webp" alt="Procesador AMD Ryzen 5 5500" class="product-image">
+                        </div>
+                        <div>
+                            <p class="product-title">Procesador AMD Ryzen 5 5500 3.6GHz Box</p>
+                            <div class="product-price">
+                                <span class="current-price">81.27€</span>
+                                <span class="old-price">189€</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Tarjeta SIN descuento -->
+                    <article class="product-card">
+                        <div>
+                            <img src="../public/images/products/1.webp" alt="Sony PlayStation 5 Slim" class="product-image">
+                        </div>
+                        <div>
+                            <p class="product-title">Sony PlayStation 5 Slim Chasis E</p>
+                            <div class="product-price">
+                                <span class="current-price">649.99€</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Si no hay resultados: <p class="no-results">No hay productos que coincidan con la búsqueda.</p> -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== VENTANA DE DETALLES (abierta de ejemplo) ========== -->
+    <!-- En React: se muestra solo si hay un producto seleccionado -->
+    <div class="modal"></div>
+    <dialog class="modal-detail" open>
+        <section class="product-detail">
+            <div>
+                <span class="discount-badge">57%</span>
+                <img src="../public/images/products/23.webp" alt="" class="product-image">
+            </div>
+            <div>
+                <h2>Procesador AMD Ryzen 5 5500 3.6GHz Box</h2>
+                <p>Componentes · CPU</p>
+                <div class="product-price">
+                    <span class="current-price">81.27€</span>
+                    <span class="old-price">189€</span>
+                </div>
+                <p>Descripción del producto...</p>
+            </div>
+        </section>
+        <div class="modal-buttons">
+            <button id="btn-close-modal">Cerrar</button>
+            <button id="add-to-cart">Añadir al carrito</button>
+        </div>
+    </dialog>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="pc-footer">
+        <div class="brands">
+            <img src="../public/images/footer/hp.png" alt="HP">
+            <img src="../public/images/footer/samsung.png" alt="Samsung">
+            <img src="../public/images/footer/apple.png" alt="Apple">
+            <img src="../public/images/footer/intel.png" alt="Intel">
+            <img src="../public/images/footer/windows11.png" alt="Windows 11">
+            <img src="../public/images/footer/corsair-brand-store.png" alt="Corsair">
+            <img src="../public/images/footer/logitech-logo.png" alt="Logitech">
+            <img src="../public/images/footer/logos-partners-asus-1-2.png" alt="Asus">
+        </div>
+        <div class="footer-container">
+            <div class="footer-info">
+                <h4>PcComponentes es tu tienda online de tecnología e informática</h4>
+                <p>Somos la <b>tienda online líder en tecnología</b>, basada en la confianza, la experiencia de compra y el conocimiento del sector tecnológico.</p>
+                <h4>Los expertos en tecnología más comprometidos contigo</h4>
+                <ul>
+                    <li><b>Envíos gratuitos</b> a partir de 50€ siempre en <b>24 horas*</b>.</li>
+                    <li><b>Garantía</b> con la mejor solución para ti en <b>24h</b>.</li>
+                    <li><b>Devoluciones gratuitas</b>.</li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <div>
+                    <h5>Por qué comprar</h5>
+                    <a href="#">Cómo comprar</a>
+                    <a href="#">Formas de pago</a>
+                    <a href="#">Gastos de envío</a>
+                    <a href="#">Preguntas frecuentes</a>
+                </div>
+                <div>
+                    <h5>Quiénes somos</h5>
+                    <a href="#">Quiénes somos</a>
+                    <a href="#">Nuestras tiendas</a>
+                    <a href="#">Aviso legal</a>
+                    <a href="#">Privacidad</a>
+                </div>
+                <div>
+                    <h5>Comunidad</h5>
+                    <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+                    <a href="#"><i class="fab fa-youtube"></i> Youtube</a>
+                    <a href="#"><i class="fab fa-tiktok"></i> TikTok</a>
+                </div>
+                <div class="badges-payments">
+                    <div class="badges">
+                        <img src="../public/images/footer/eAward.png" alt="E-awards">
+                        <img src="../public/images/footer/eCommerceAwards.png" alt="Awards España">
+                    </div>
+                    <div class="payments">
+                        <img src="../public/images/footer/mastercard.png" alt="Mastercard">
+                        <img src="../public/images/footer/Visa.png" alt="Visa">
+                        <img src="../public/images/footer/Paypal.png" alt="Paypal">
+                        <img src="../public/images/footer/GooglePay.png" alt="Google Pay">
+                        <img src="../public/images/footer/ApplePay.png" alt="Apple Pay">
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                Proyecto de clase 1º DAW (LLM) · Clon de PcComponentes pasado a React en 2º DAW (DWeC).
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,162 @@
+[
+    {
+        "id": 1,
+        "name": "Procesador AMD Ryzen 5 5500 3.6GHz Box",
+        "category": "Componentes",
+        "subcategory": "CPU",
+        "price": 189.0,
+        "discount": 0.57,
+        "description": "Cuando cuentas con la arquitectura de procesadores de escritorio más avanzada del mundo para jugadores y creadores de contenido, las posibilidades son infinitas. Ya sea que juegues los juegos más recientes, diseñes el próximo rascacielos o proceses datos, necesitas un procesador poderoso que pueda dar respuesta a todas estas demandas, y más. Sin lugar a dudas, los procesadores para computadoras de escritorio AMD Ryzen™ serie 5000 elevan el nivel de expectativa para jugadores y artistas por igual.",
+        "image": "23.webp"
+    },
+    {
+        "id": 2,
+        "name": "Tarjeta Gráfica Gigabyte GeForce RTX 5060 WINDFORCE MAX OC 8GB GDDR7 Reflex 2 RTX AI DLSS4",
+        "category": "Componentes",
+        "subcategory": "Tarjeta gráfica",
+        "price": 377.63,
+        "discount": 0.12,
+        "description": "La Gigabyte GeForce RTX 5060 WINDFORCE MAX OC redefine el rendimiento gráfico para gamers y creadores exigentes. Equipada con arquitectura NVIDIA Blackwell y 3840 núcleos CUDA, ofrece una experiencia fluida en juegos AAA y aplicaciones profesionales, permitiendo aprovechar tecnologías de Ray Tracing de cuarta generación y DLSS 4 para multiplicar los FPS mediante IA sin sacrificar calidad visual.",
+        "image": "25.webp"
+    },
+    {
+        "id": 3,
+        "name": "Memoria RAM Forgeon Cyclone PLUS V2 DDR4 3200 MHz 32GB 2x16GB CL16",
+        "category": "Componentes",
+        "subcategory": "RAM",
+        "price": 328.99,
+        "discount": 0.2,
+        "description": "Hemos creado nuestras propias marcas para eliminar intermediarios, ajustar costes y controlar la calidad de principio a fin con un objetivo claro: ofrecerte rendimiento, fiabilidad y diseño al mejor precio.",
+        "image": "10.webp"
+    },
+    {
+        "id": 4,
+        "name": "Fuente Alimentación MSI MAG A650BN 650W 80 Plus Bronze",
+        "category": "Componentes",
+        "subcategory": "Fuente de alimentación",
+        "price": 57.99,
+        "discount": 0.0,
+        "description": "MAG A650BN proporciona a los jugadores una opción de fuente de alimentación básica segura, confiable y eficiente.",
+        "image": "7.webp"
+    },
+    {
+        "id": 5,
+        "name": "Portátil PcCom Revolt 5060 Intel Core i7-14650HX 16\" /16GB/500GB/Windows Home",
+        "category": "Ordenadores",
+        "subcategory": "Portátil",
+        "price": 1799.99,
+        "discount": 0.27,
+        "description": "Hemos creado nuestras propias marcas para eliminar intermediarios, ajustar costes y controlar la calidad de principio a fin con un objetivo claro: ofrecerte rendimiento, fiabilidad y diseño al mejor precio.",
+        "image": "17.webp"
+    },
+    {
+        "id": 6,
+        "name": "PcCom Imperial AMD Ryzen 7 5700X / 32GB / 1TB SSD / RTX 5070 / Windows 11 Home",
+        "category": "Ordenadores",
+        "subcategory": "Sobremesa",
+        "price": 1999.0,
+        "discount": 0.2,
+        "description": "Hemos creado nuestras propias marcas para eliminar intermediarios, ajustar costes y controlar la calidad de principio a fin con un objetivo claro: ofrecerte rendimiento, fiabilidad y diseño al mejor precio.",
+        "image": "34.webp"
+    },
+    {
+        "id": 7,
+        "name": "Portátil Apple Macbook Air Apple M4 10 Núcleos/16 GB/512GB SSD/GPU 10 Núcleos/13.6\"",
+        "category": "Ordenadores",
+        "subcategory": "Portátil",
+        "price": 1449.0,
+        "discount": 0.15,
+        "description": "El brutal rendimiento del chip M4 y sus hasta 18 horas de autonomía convierten al MacBook Air en la herramienta ideal para todo lo que se te ocurra.",
+        "image": "80.webp"
+    },
+    {
+        "id": 8,
+        "name": "Ratón Logitech MX Master 4 Inalámbrico RF + Bluetooth 8000 DPI Grafito",
+        "category": "Periféricos",
+        "subcategory": "Ratón",
+        "price": 129.0,
+        "discount": 0.0,
+        "description": "Impulsa tu productividad con el ratón Logitech MX Master 4 inalámbrico 8000 DPI grafito: desbloquea un nuevo nivel de control, precisión y fluidez en cada tarea avanzada.",
+        "image": "22.webp"
+    },
+    {
+        "id": 9,
+        "name": "Ozone Alliance Teclado Gaming Retroiluminado",
+        "category": "Periféricos",
+        "subcategory": "Teclado",
+        "price": 39.9,
+        "discount": 0.3,
+        "description": "El teclado Ozone Alliance es el resultado perfecto de la integración de lo mejor de los teclados mecánicos y de membrana. Robusto, fabricado con materiales de gran calidad, desde su cable trenzado pasando por cada uno de sus switches, Alliance ofrece máximo confort, convirtiéndose en el mejor compañero en cada partida.",
+        "image": "52.webp"
+    },
+    {
+        "id": 10,
+        "name": "Monitor MSI PRO MP243XW 23.8\" LED IPS FullHD 100Hz",
+        "category": "Periféricos",
+        "subcategory": "Monitor",
+        "price": 119.0,
+        "discount": 0.37,
+        "description": "Optimiza tu espacio de trabajo y eleva tu productividad con el Monitor MSI PRO MP243XW. Su panel IPS de 23,8 pulgadas FullHD y tasa de refresco de 100 Hz ofrecen una experiencia visual fluida y precisa, perfecta para profesionales y entusiastas que buscan calidad y versatilidad en un formato compacto.",
+        "image": "69.webp"
+    },
+    {
+        "id": 11,
+        "name": "Forgeon General Auriculares Gaming Inalámbricos PC/PS4/PS5/Xbox/Xbox X/Switch Negros",
+        "category": "Periféricos",
+        "subcategory": "Sonido",
+        "price": 104.99,
+        "discount": 0.23,
+        "description": "Hemos creado nuestras propias marcas para eliminar intermediarios, ajustar costes y controlar la calidad de principio a fin con un objetivo claro: ofrecerte rendimiento, fiabilidad y diseño al mejor precio.",
+        "image": "30.webp"
+    },
+    {
+        "id": 12,
+        "name": "Sony PlayStation 5 Slim Chasis E",
+        "category": "Consolas y videojuegos",
+        "subcategory": "PlayStation",
+        "price": 649.99,
+        "discount": 0.0,
+        "description": "La consola PS5® hace posibles nuevas formas de juego que jamás habías imaginado. Experimenta tiempos de carga ultrarrápidos con la SSD de alta velocidad, una inmersión más profunda gracias a la retroalimentación háptica, gatillos adaptativos y Audio 3D2, además de una nueva generación de increíbles juegos de PlayStation®.",
+        "image": "1.webp"
+    },
+    {
+        "id": 13,
+        "name": "Nintendo Switch 2 7.9\" FullHD HDR 120Hz 256GB Magnetic Joy-Con Modo Ratón Azul/Rojo",
+        "category": "Consolas y videojuegos",
+        "subcategory": "Nintendo",
+        "price": 469.0,
+        "discount": 0.0,
+        "description": "Juega en una pantalla más grande, de 1080p, o conecta la consola al televisor para jugar en una resolución de hasta 4K*. Gracias a la compatibilidad con el alto rango dinámico (HDR), la tasa de refresco variable (VRR) y una frecuencia de imágenes de hasta 120 fps, disfrutarás de colores nítidos e intensos, así como de partidas fluidas.",
+        "image": "67.webp"
+    },
+    {
+        "id": 14,
+        "name": "Microsoft Xbox Series S 512GB Blanca",
+        "category": "Consolas y videojuegos",
+        "subcategory": "Xbox",
+        "price": 399.99,
+        "discount": 0.0,
+        "description": "Rendimiento de nueva generación en la Xbox más pequeña de la historia. La nueva generación de videojuegos ofrece nuestra biblioteca de lanzamientos digitales más grande a la Xbox más pequeña de la historia. Con mundos más dinámicos, tiempos de carga más rápidos y la adición de Xbox Game Pass (se vende por separado), la Xbox Series S totalmente digital es el mejor valor disponible en el mundo de los videojuegos.",
+        "image": "38.webp"
+    },
+    {
+        "id": 15,
+        "name": "Apple iPhone 15 128GB Negro Libre",
+        "category": "Móviles y tablets",
+        "subcategory": "Móvil",
+        "price": 859.0,
+        "discount": 0.25,
+        "description": "El Apple iPhone 15 128 GB Negro está diseñado para quienes buscan un smartphone premium, compacto y potente. Su pantalla OLED Super Retina XDR de 6,1 pulgadas ofrece una experiencia visual sobresaliente, con colores intensos, negros profundos y hasta 2.000 nits de brillo máximo en exteriores.",
+        "image": "28.webp"
+    },
+    {
+        "id": 16,
+        "name": "Apple iPad 2025 11\" WiFi 128GB Rosa",
+        "category": "Móviles y tablets",
+        "subcategory": "Tablet",
+        "price": 399.0,
+        "discount": 0.07,
+        "description": "Disfruta de una experiencia visual envolvente y un rendimiento ultrarrápido con el Apple iPad WiFi 11\" 128GB Rosa. Su pantalla Liquid Retina y el chip A16 ofrecen fluidez y precisión para profesionales, estudiantes y creadores.",
+        "image": "53.webp"
+    }
+]
