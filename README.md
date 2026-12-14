@@ -1,16 +1,67 @@
-# React + Vite
+# PcComponentes - Projecte LLM passat a React
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Projecte de la UT2 de **Desenvolupament Web en Entorn Client (DWeC)** de 2n de DAW.
 
-Currently, two official plugins are available:
+He agafat el projecte de grup de **LLM de 1r de DAW** (un clon de la botiga online PcComponentes, fet amb HTML, CSS, JavaScript, PHP i MySQL) i l'he passat a **React + Vite**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Projecte original de 1r: https://github.com/YagoESP/PROYECTO_DAW1_LLM
+- Web desplegada a Netlify: https://projecte-client-carlos.netlify.app
 
-## React Compiler
+## Què he simplificat respecte a l'original
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- He tret la base de dades, el PHP, el login i el panell d'administració.
+- Els productes ara es carreguen des d'un fitxer JSON (`public/data/products.json`) amb 16 productes.
+- He tret els carrusels i algunes seccions per deixar la pàgina més senzilla.
+- He reaprofitat el CSS original i he afegit els estils que calien per a la versió React.
 
-## Expanding the Oxlint configuration
+## Funcionalitats
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- **Llistat de productes** carregat amb `fetch` dins d'un `useEffect`.
+- **Preus amb descompte**: badge amb el percentatge, preu final i preu original ratllat.
+- **Finestra de detall** (`dialog`) en clicar un producte.
+- **Filtre per categoria** amb els botons de la secció i amb el selector de la capçalera.
+- **Cercador** per nom de producte (amb la lupa o amb Enter).
+- **Ordenació** per preu (de menor a major) i per descompte més gran.
+- **Cistella** feta amb `useImmer`: afegir productes, canviar quantitats, eliminar-los, total i comptador a la capçalera.
+
+## Estructura
+
+```
+public/
+  data/products.json      → dades dels productes
+  images/                 → logo, productes i imatges del footer
+plantilla/index.html      → HTML estàtic de partida (versió simplificada de l'original)
+src/
+  App.jsx                 → component principal (estat compartit: cerca, categoria i cistella)
+  App.css                 → estils
+  components/
+    header.jsx            → logo, cercador i botó de la cistella
+    cart.jsx              → panell lateral de la cistella
+    banner.jsx            → banners promocionals
+    main.jsx              → llistat, filtres i ordenació
+    dialog.jsx            → finestra de detall del producte
+    footer.jsx            → peu de pàgina
+  functions/
+    filter.jsx            → filtrar per categoria i text
+    sort.jsx              → ordenar per preu o descompte
+```
+
+## Tecnologies
+
+- React 19 + Vite
+- use-immer
+- Font Awesome (icones)
+- Netlify (desplegament continu des de GitHub)
+
+## Com executar-lo
+
+```bash
+npm install
+npm run dev
+```
+
+Per generar la versió de producció:
+
+```bash
+npm run build
+```
