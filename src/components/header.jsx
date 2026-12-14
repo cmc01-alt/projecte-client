@@ -1,11 +1,20 @@
-export default function Header() {
+import { useState } from "react";
+
+export default function Header({ category, onCategory, onSearch }) {
+    const [text, setText] = useState("");
+
+    function handleSubmit(e) {
+        e.preventDefault();
+        onSearch(text);
+    }
+
     return (
         <header>
             <nav>
                 <a href="#"><img src="./images/logo-llm.png" alt="PcComponentes" className="logo" /></a>
 
-                <section className="barra-busqueda">
-                    <select className="catalogo">
+                <form className="barra-busqueda" onSubmit={handleSubmit}>
+                    <select className="catalogo" value={category} onChange={(e) => onCategory(e.target.value)}>
                         <option value="-1">Todo el catálogo</option>
                         <option value="Componentes">Componentes</option>
                         <option value="Ordenadores">Ordenadores</option>
@@ -13,9 +22,9 @@ export default function Header() {
                         <option value="Consolas y videojuegos">Consolas y videojuegos</option>
                         <option value="Móviles y tablets">Móviles y tablets</option>
                     </select>
-                    <input type="text" className="buscar" placeholder="   Buscar" />
-                    <button className="btn-buscar"><i className="fa-solid fa-magnifying-glass"></i></button>
-                </section>
+                    <input type="text" className="buscar" placeholder="   Buscar" value={text} onChange={(e) => setText(e.target.value)} />
+                    <button type="submit" className="btn-buscar"><i className="fa-solid fa-magnifying-glass"></i></button>
+                </form>
 
                 <section className="top-bar-right">
                     <div className="cart-wrapper">
