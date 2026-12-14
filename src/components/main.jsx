@@ -1,10 +1,13 @@
 import { useState, useEffect } from "react";
 
 import Banner from "./banner";
+import Dialog from "./dialog.jsx";
 
 export default function Main() {
     const [products, setProducts] = useState([]);
     const [filteredProducts, setFilteredProducts] = useState([]);
+    const [selectedProduct, setSelectedProduct] = useState(null);
+    const [dialog, setDialog] = useState(false);
 
     useEffect(() => {
         fetch("data/products.json")
@@ -18,6 +21,16 @@ export default function Main() {
             })
             .catch(error => console.error(error))
     }, [])
+
+    function handleDialogOpen(product) {
+        setSelectedProduct(product);
+        setDialog(true);
+    }
+
+    function handleDialogClose() {
+        setDialog(false);
+        setSelectedProduct(null);
+    }
 
     return (
         <main>
@@ -45,7 +58,7 @@ export default function Main() {
 
                     <div className="products-grid">
                         {filteredProducts.map(product =>
-                            <article key={product.id} className="product-card">
+                            <article key={product.id} className="product-card" onClick={() => handleDialogOpen(product)}>
                                 <div>
                                     {product.discount > 0 && <span className="discount-badge">{Math.round(product.discount * 100)}%</span>}
                                     <img src={"./images/products/"+product.image} alt={product.name} className="product-image" />
@@ -62,6 +75,9 @@ export default function Main() {
                     </div>
                 </div>
             </section>
+
+            <div className="modal" style={{ display: (dialog ? "block" : "") }} onClick={handleDialogClose}></div>
+            {dialog && <Dialog product={selectedProduct} onClose={handleDialogClose} />}
         </main>
     );
 }

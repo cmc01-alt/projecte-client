@@ -761,6 +761,7 @@ body {
    (en el original se usaba showModal()), así que la centramos a mano
    y ponemos una capa oscura detrás, como en los ejercicios de clase */
 .modal {
+    display: none;
     position: fixed;
     top: 0;
     left: 0;
